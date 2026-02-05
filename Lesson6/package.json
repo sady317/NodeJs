@@ -1,0 +1,15 @@
+{
+  "name": "lesson6",
+  "version": "1.0.0",
+  "description": "This is Routing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "keywords": [
+    "\"practise\""
+  ],
+  "author": "Sady Chowdhury",
+  "license": "ISC"
+}
